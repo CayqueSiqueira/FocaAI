@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+*.egg-info/
+build/
+dist/
+
+# Virtual Environments
+venv/
+env/
+.venv/
+openvino_env/
+pyvenv.cfg
+
+# Environment / Secrets
+.env
+.env.*
+*.secret
+*.key
+*.pem
+
+# Logs / Temporary files
+logs/
+*.log
+*.tmp
+*.bak
+
+# Reports / Outputs
+attention_report.txt
+
+# Test / Coverage
+.pytest_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+
+# Models / Artifacts (OpenVINO)
+models/**/*.bin
+models/**/*.xml
+**/intel/**/*.bin
+**/intel/**/*.xml
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+!.gitkeep
